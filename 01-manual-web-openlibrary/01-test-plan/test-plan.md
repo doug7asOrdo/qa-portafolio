@@ -26,7 +26,7 @@ El objetivo es validar el correcto funcionamiento, la usabilidad y la consistenc
 
 ## 6. Entorno de Pruebas (Test Environment)
 - Sistema Operativo: Windows
-- Navegador y versión: Edge / Chrome + versión)
+- Navegador: Edge / Chrome
 - Dispositivo: Desktop y Laptop.
 
 ## 7. Herramientas
